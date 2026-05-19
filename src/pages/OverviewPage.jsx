@@ -44,7 +44,7 @@ export default function OverviewPage() {
         <div style={{ position: 'absolute', right: 24, top: 0, bottom: 0, display: 'flex', alignItems: 'center', fontSize: 80, opacity: 0.08 }}>🍜</div>
         <div style={{ position: 'relative', zIndex: 1 }}>
           <p style={{ color: 'rgba(255,255,255,0.5)', fontSize: 13, margin: 0 }}>{greeting} 👋</p>
-          <h2 style={{ color: '#fff', fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: 26, margin: '4px 0 6px' }}>{currentVendor?.name}</h2>
+          <h2 style={{ color: '#fff', fontFamily: "Roboto Mono", fontWeight: 800, fontSize: 26, margin: '4px 0 6px' }}>{currentVendor?.name}</h2>
           <p style={{ color: 'rgba(255,255,255,0.45)', fontSize: 14, margin: 0 }}>Here's your restaurant at a glance today.</p>
         </div>
       </div>
@@ -60,7 +60,7 @@ export default function OverviewPage() {
                 </div>
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <div style={{ color: '#64748b', fontSize: 12, fontWeight: 500, marginBottom: 3 }}>{m.label}</div>
-                  <div style={{ fontSize: 26, fontWeight: 800, fontFamily: 'Syne, sans-serif', color: '#0f172a', lineHeight: 1 }}>{m.value}</div>
+                  <div style={{ fontSize: 26, fontWeight: 800, fontFamily: "Roboto Mono", color: '#0f172a', lineHeight: 1 }}>{m.value}</div>
                 </div>
                 <div style={{ background: '#f0fdf4', color: '#16a34a', fontSize: 10, fontWeight: 700, padding: '3px 8px', borderRadius: 20, flexShrink: 0 }}>{m.trend}</div>
               </div>
@@ -73,7 +73,7 @@ export default function OverviewPage() {
       <div className="fd-card">
         <div style={{ padding: '18px 22px', borderBottom: '1px solid #f1f5f9', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
           <div>
-            <h5 style={{ fontFamily: 'Syne, sans-serif', fontWeight: 700, margin: 0, fontSize: 16 }}>Recent Transactions</h5>
+            <h5 style={{ fontFamily: "Roboto Mono", fontWeight: 700, margin: 0, fontSize: 16 }}>Recent Transactions</h5>
             <p style={{ color: '#64748b', fontSize: 12, margin: 0, marginTop: 2 }}>Latest {Math.min(orders.length, 8)} orders</p>
           </div>
           <i className="bi bi-lightning-charge-fill" style={{ color: '#f59e0b', fontSize: 18 }} />

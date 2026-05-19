@@ -193,7 +193,7 @@ export default function CatalogPage() {
         <div style={{ position: 'fixed', inset: 0, background: 'rgba(15,23,42,0.6)', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 999 }}>
           <div style={{ background: '#fff', borderRadius: 18, padding: 32, maxWidth: 360, width: '90%', textAlign: 'center', boxShadow: '0 20px 60px rgba(0,0,0,0.2)' }}>
             <div style={{ width: 56, height: 56, borderRadius: '50%', background: '#fff7ed', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 16px', fontSize: 24 }}>⚠️</div>
-            <h5 style={{ fontFamily: 'Syne, sans-serif', fontWeight: 700, marginBottom: 8 }}>Remove this item?</h5>
+            <h5 style={{ fontFamily: "Roboto Mono", fontWeight: 700, marginBottom: 8 }}>Remove this item?</h5>
             <p style={{ color: '#64748b', fontSize: 14, marginBottom: 24 }}>This action cannot be undone. The item will be permanently removed from your catalog.</p>
             <div style={{ display: 'flex', gap: 10 }}>
               <button style={{ flex: 1, padding: '10px', borderRadius: 10, border: '1.5px solid #e2e8f0', background: '#fff', cursor: 'pointer', fontWeight: 600, fontFamily: 'DM Sans, sans-serif' }} onClick={() => setRemoveTargetId(null)}>Cancel</button>
@@ -208,7 +208,7 @@ export default function CatalogPage() {
         <div style={{ position: 'fixed', inset: 0, background: 'rgba(15,23,42,0.6)', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 999, padding: 20 }} onClick={(e) => { if (e.target === e.currentTarget) setModalVisible(false); }}>
           <div style={{ background: '#fff', borderRadius: 20, width: '100%', maxWidth: 520, boxShadow: '0 20px 60px rgba(0,0,0,0.2)', maxHeight: '90vh', overflowY: 'auto' }}>
             <div style={{ padding: '22px 26px', borderBottom: '1px solid #f1f5f9', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-              <h5 style={{ fontFamily: 'Syne, sans-serif', fontWeight: 700, margin: 0 }}>{editingItem ? 'Edit Menu Item' : 'Add Menu Item'}</h5>
+              <h5 style={{ fontFamily: "Roboto Mono", fontWeight: 700, margin: 0 }}>{editingItem ? 'Edit Menu Item' : 'Add Menu Item'}</h5>
               <button style={{ width: 32, height: 32, borderRadius: 8, border: '1.5px solid #e2e8f0', background: '#fff', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#64748b' }} onClick={() => setModalVisible(false)}>
                 <i className="bi bi-x" style={{ fontSize: 18 }} />
               </button>

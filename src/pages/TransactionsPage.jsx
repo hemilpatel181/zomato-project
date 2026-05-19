@@ -92,7 +92,7 @@ export default function TransactionsPage() {
             >
               <div style={{ padding: '16px', textAlign: 'center' }}>
                 <div style={{ color: card.color, fontSize: 18, marginBottom: 4 }}><i className={`bi ${card.icon}`} /></div>
-                <div style={{ fontSize: 24, fontWeight: 800, fontFamily: 'Syne, sans-serif', color: card.color }}>{pipelineCounts[card.key] || 0}</div>
+                <div style={{ fontSize: 24, fontWeight: 800, fontFamily: "Roboto Mono", color: card.color }}>{pipelineCounts[card.key] || 0}</div>
                 <div style={{ fontSize: 11, color: '#64748b', marginTop: 2, fontWeight: 500 }}>{card.label}</div>
               </div>
             </div>
@@ -180,7 +180,7 @@ export default function TransactionsPage() {
         <div style={{ position: 'fixed', inset: 0, background: 'rgba(15,23,42,0.6)', display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 999, padding: 20 }} onClick={(e) => { if (e.target === e.currentTarget) setDetailView(null); }}>
           <div style={{ background: '#fff', borderRadius: 20, width: '100%', maxWidth: 560, boxShadow: '0 20px 60px rgba(0,0,0,0.2)', maxHeight: '90vh', overflowY: 'auto' }}>
             <div style={{ padding: '22px 26px', borderBottom: '1px solid #f1f5f9', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-              <h5 style={{ fontFamily: 'Syne, sans-serif', fontWeight: 700, margin: 0 }}>Order Details</h5>
+              <h5 style={{ fontFamily: "Roboto Mono", fontWeight: 700, margin: 0 }}>Order Details</h5>
               <button style={{ width: 32, height: 32, borderRadius: 8, border: '1.5px solid #e2e8f0', background: '#fff', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#64748b' }} onClick={() => setDetailView(null)}>
                 <i className="bi bi-x" style={{ fontSize: 18 }} />
               </button>
@@ -206,7 +206,7 @@ export default function TransactionsPage() {
                 </div>
               )}
 
-              <h6 style={{ fontFamily: 'Syne, sans-serif', fontWeight: 700, marginBottom: 12 }}>Ordered Items</h6>
+              <h6 style={{ fontFamily: "Roboto Mono", fontWeight: 700, marginBottom: 12 }}>Ordered Items</h6>
               <div style={{ border: '1px solid #f1f5f9', borderRadius: 12, overflow: 'hidden', marginBottom: 20 }}>
                 {detailView.items?.map((item, i) => (
                   <div key={i} style={{ display: 'flex', justifyContent: 'space-between', padding: '12px 16px', borderBottom: i < detailView.items.length - 1 ? '1px solid #f1f5f9' : 'none' }}>
@@ -220,7 +220,7 @@ export default function TransactionsPage() {
                 </div>
               </div>
 
-              <h6 style={{ fontFamily: 'Syne, sans-serif', fontWeight: 700, marginBottom: 12 }}>Order Timeline</h6>
+              <h6 style={{ fontFamily: "Roboto Mono", fontWeight: 700, marginBottom: 12 }}>Order Timeline</h6>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
                 {STATUS_PIPELINE.map((s) => {
                   const currentIdx = STATUS_PIPELINE.indexOf(detailView.status);

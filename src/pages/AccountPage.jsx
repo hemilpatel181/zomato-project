@@ -56,7 +56,7 @@ export default function AccountPage() {
               {avatarSrc ? (
                 <img src={avatarSrc} alt="" style={{ width: 96, height: 96, borderRadius: '50%', border: '4px solid #fff', objectFit: 'cover', boxShadow: '0 4px 20px rgba(0,0,0,0.15)' }} />
               ) : (
-                <div style={{ width: 96, height: 96, borderRadius: '50%', border: '4px solid #fff', background: 'linear-gradient(135deg, #16a34a, #f59e0b)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 36, fontWeight: 800, color: '#fff', fontFamily: 'Syne, sans-serif', boxShadow: '0 4px 20px rgba(0,0,0,0.15)' }}>
+                <div style={{ width: 96, height: 96, borderRadius: '50%', border: '4px solid #fff', background: 'linear-gradient(135deg, #16a34a, #f59e0b)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 36, fontWeight: 800, color: '#fff', fontFamily: "Roboto Mono", boxShadow: '0 4px 20px rgba(0,0,0,0.15)' }}>
                   {initials}
                 </div>
               )}
@@ -69,7 +69,7 @@ export default function AccountPage() {
           {/* Name + badge */}
           <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', marginBottom: 28, flexWrap: 'wrap', gap: 12 }}>
             <div>
-              <h3 style={{ fontFamily: 'Syne, sans-serif', fontWeight: 800, margin: 0, fontSize: 24 }}>{vendor?.name}</h3>
+              <h3 style={{ fontFamily: "Roboto Mono", fontWeight: 800, margin: 0, fontSize: 24 }}>{vendor?.name}</h3>
               <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginTop: 8 }}>
                 <span style={{ background: '#f0fdf4', color: '#16a34a', fontSize: 11, fontWeight: 700, padding: '4px 12px', borderRadius: 20, border: '1px solid #bbf7d0' }}>
                   ✓ Active Account
@@ -92,7 +92,7 @@ export default function AccountPage() {
           <div style={{ height: 1, background: '#f1f5f9', marginBottom: 28 }} />
 
           {/* Info grid */}
-          <h5 style={{ fontFamily: 'Syne, sans-serif', fontWeight: 700, marginBottom: 18, fontSize: 16 }}>Contact Information</h5>
+          <h5 style={{ fontFamily: "Roboto Mono", fontWeight: 700, marginBottom: 18, fontSize: 16 }}>Contact Information</h5>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: 16 }}>
             {infoFields.map((field) => (
               <div key={field.label} style={{ display: 'flex', gap: 14, alignItems: 'flex-start', background: '#f8fafc', borderRadius: 14, padding: '16px 18px', border: '1px solid #f1f5f9' }}>

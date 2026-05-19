@@ -46,11 +46,11 @@ export default function SignUpPage() {
           <div style={{ display: 'flex', alignItems: 'center', gap: 14, marginBottom: 48 }}>
             <div className='fd-brand-icon'><i className="bi bi-bag-heart-fill" /></div>
             <div>
-              <div style={{ color: '#fff', fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: 20, lineHeight: 1 }}>Zomato Partner</div>
+              <div style={{ color: '#fff', fontFamily: "Roboto Mono", fontWeight: 800, fontSize: 20, lineHeight: 1 }}>Zomato Partner</div>
               <div style={{ color: '#f59e0b', fontSize: 10, fontWeight: 700, letterSpacing: 2, textTransform: 'uppercase' }}>Zomato</div>
             </div>
           </div>
-          <h1 style={{ color: '#fff', fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: 36, lineHeight: 1.15, marginBottom: 20 }}>
+          <h1 style={{ color: '#fff', fontFamily: "Roboto Mono", fontWeight: 800, fontSize: 36, lineHeight: 1.15, marginBottom: 20 }}>
             List your<br />
             <span style={{ color: '#4ade80' }}>restaurant</span><br />
             today.
@@ -64,7 +64,7 @@ export default function SignUpPage() {
       <div className="fd-auth-right">
         <div className="fd-auth-card" style={{ maxWidth: 480 }}>
           <div style={{ marginBottom: 24 }}>
-            <h2 style={{ fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: 24, color: '#0f172a', margin: 0 }}>Create your account</h2>
+            <h2 style={{ fontFamily: "Roboto Mono", fontWeight: 800, fontSize: 24, color: '#0f172a', margin: 0 }}>Create your account</h2>
             <p style={{ color: '#64748b', marginTop: 6, fontSize: 14 }}>Get started in less than 2 minutes</p>
           </div>
 

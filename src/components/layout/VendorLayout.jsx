@@ -120,7 +120,7 @@ export default function VendorLayout() {
                 {currentVendor?.image ? (
                   <img src={`http://localhost:3000${currentVendor.image}`} alt="" style={{ width: 34, height: 34, borderRadius: '50%', objectFit: 'cover', border: '2px solid #16a34a' }} />
                 ) : (
-                  <div style={{ width: 34, height: 34, borderRadius: '50%', background: 'linear-gradient(135deg, #16a34a, #f59e0b)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#fff', fontWeight: 800, fontSize: 14, fontFamily: 'Syne, sans-serif' }}>
+                  <div style={{ width: 34, height: 34, borderRadius: '50%', background: 'linear-gradient(135deg, #16a34a, #f59e0b)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#fff', fontWeight: 800, fontSize: 14, fontFamily: "Roboto Mono" }}>
                     {initials}
                   </div>
                 )}
